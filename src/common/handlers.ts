@@ -355,7 +355,7 @@ async function getWarpConfigs(request: Request, env: Env): Promise<Response> {
                 Endpoint = ${endpoint}
                 PersistentKeepalive = 25`;
 
-            zip.file(`${_project_}-Warp-${index + 1}.conf`, trimLines(config));
+            zip.file(`Doping-VPN-Warp-${index + 1}.conf`, trimLines(config));
         });
 
         const zipBlob = await zip.generateAsync({ type: "blob" });
@@ -364,7 +364,7 @@ async function getWarpConfigs(request: Request, env: Env): Promise<Response> {
         return new Response(arrayBuffer, {
             headers: {
                 "Content-Type": "application/zip",
-                "Content-Disposition": `attachment; filename="${_project_}-Warp-${isPro ? "Pro-" : ""}configs.zip"`,
+                "Content-Disposition": `attachment; filename="Doping-VPN-Warp-${isPro ? "Pro-" : ""}configs.zip"`,
             },
         });
     } catch (error) {
@@ -630,7 +630,7 @@ export async function getURLConfigs() {
     });
 
     if (outProxy) {
-        let chainRemark = `#${encodeURIComponent('💦 Chain proxy 🔗')}`;
+        let chainRemark = `#${encodeURIComponent('🎖 Chain proxy 🔗')}`;
         if (outProxy.startsWith('socks') || outProxy.startsWith('http')) {
             const regex = /^(?:socks|http):\/\/([^@]+)@/;
             const isUserPass = outProxy.match(regex);
@@ -650,7 +650,7 @@ export async function getURLConfigs() {
             'Content-Type': 'text/plain;charset=utf-8',
             'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',
             'CDN-Cache-Control': 'no-store',
-            'Profile-Title': `base64:${base64EncodeUtf8(`💦 ${_project_} Raw`)}`,
+            'Profile-Title': `base64:${base64EncodeUtf8(`🎖 ${_project_} Raw`)}`,
             'DNS': remoteDNS
         }
     });

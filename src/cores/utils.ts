@@ -88,7 +88,7 @@ export function generateRemark(
         ? addressType = 'Clean IP'
         : addressType = isDomain(address) ? 'Domain' : isIPv4(address) ? 'IPv4' : isIPv6(address) ? 'IPv6' : '';
 
-    return `💦 ${index} - ${chainSign}${protoSign}${configType} - ${addressType} : ${port}`;
+    return `🎖 ${index} - ${chainSign}${protoSign}${configType} - ${addressType} : ${port}`;
 }
 
 export function randomUpperCase(str: string): string {

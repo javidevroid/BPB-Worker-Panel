@@ -1,11 +1,11 @@
 :root {
-    --color: black;
-    --header-color: #09639f;
-    --background-color: #fff;
-    --table-active-color: #f2f2f2;
-    --border-color: #ddd;
-    --button-color: #09639f;
-    --header-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+    --color: #e2e8f0;
+    --header-color: #d4af37;
+    --background-color: #0c0c0e;
+    --table-active-color: #1e1e24;
+    --border-color: #27272a;
+    --button-color: #d4af37;
+    --header-shadow: 2px 2px 8px rgba(212, 175, 55, 0.2);
 }
 
 body {
@@ -22,13 +22,13 @@ body {
 }
 
 body.dark-mode {
-    --color: white;
-    --header-color: #3498DB;
-    --background-color: #121212;
-    --table-active-color: #252525;
-    --border-color: #353535;
-    --button-color: #3498DB;
-    --header-shadow: 2px 2px 4px rgba(255, 255, 255, 0.25);
+    --color: #e2e8f0;
+    --header-color: #d4af37;
+    --background-color: #0c0c0e;
+    --table-active-color: #1e1e24;
+    --border-color: #27272a;
+    --button-color: #d4af37;
+    --header-shadow: 2px 2px 8px rgba(212, 175, 55, 0.2);
 }
 
 h1 {

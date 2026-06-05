@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BPB Panel v__VERSION__</title>
+    <title>🎖Doping VPN 🎖 Panel v__VERSION__</title>
     <link rel="icon" href="/favicon.ico" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet"
@@ -14,17 +14,17 @@
 
 <body>
     <h1>
-        <img class="icon" src="/favicon.ico" alt="BPB Logo"> BPB Panel <span id="panel-version"
+        <img class="icon" src="/favicon.ico" alt="Doping VPN Logo"> 🎖Doping VPN 🎖 Panel <span id="panel-version"
             style="font-size: smaller;">
             v__VERSION__
         </span>
     </h1>
     <div class="form-container container">
-        <h2><span class="material-symbols-rounded">settings</span> Settings</h2>
+        <h2><span class="material-symbols-rounded">settings</span> Settings / تنظیمات</h2>
         <form id="configForm" class="configForm" onsubmit="updateSettings(event)">
             <details>
                 <summary>
-                    <h3>Common
+                    <h3>Common / عمومی
                         <a href="https://bia-pain-bache.github.io/BPB-Worker-Panel/configuration/common/"
                             target="_blank" title="Help">
                             <span class="material-symbols-rounded">info</span>
@@ -33,53 +33,53 @@
                 </summary>
                 <div class="section">
                     <div class="form-control">
-                        <label for="localDNS">🏚️ Local DNS</label>
+                        <label for="localDNS">Local DNS / دی‌ان‌اس محلی 🏚️</label>
                         <div>
                             <input type="text" id="localDNS" name="localDNS" required>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="antiSanctionDNS">🌏 Anti Sanction DNS</label>
+                        <label for="antiSanctionDNS">Anti Sanction DNS / دی‌ان‌اس ضد تحریم 🌏</label>
                         <div>
                             <input type="text" id="antiSanctionDNS" name="antiSanctionDNS" required>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="fakeDNS">🧢 Fake DNS</label>
+                        <label for="fakeDNS">Fake DNS / دی‌ان‌اس جعلی 🧢</label>
                         <div>
                             <select id="fakeDNS" name="fakeDNS">
-                                <option value="true">Enabled</option>
-                                <option value="false">Disabled</option>
+                                <option value="true">Enabled / فعال</option>
+                                <option value="false">Disabled / غیرفعال</option>
                             </select>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="enableIPv6">🔛 IPv6</label>
+                        <label for="enableIPv6">IPv6 / آی‌پی نسخه ۶ 🔛</label>
                         <div>
                             <select id="enableIPv6" name="enableIPv6">
-                                <option value="true">Enabled</option>
-                                <option value="false">Disabled</option>
+                                <option value="true">Enabled / فعال</option>
+                                <option value="false">Disabled / غیرفعال</option>
                             </select>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="allowLANConnection">⛔ Allow connections from LAN</label>
+                        <label for="allowLANConnection">Allow LAN connections / اتصال از شبکه داخلی ⛔</label>
                         <div>
                             <select id="allowLANConnection" name="allowLANConnection">
-                                <option value="true">Enabled</option>
-                                <option value="false">Disabled</option>
+                                <option value="true">Enabled / فعال</option>
+                                <option value="false">Disabled / غیرفعال</option>
                             </select>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="logLevel">🎚️ Log Level</label>
+                        <label for="logLevel">Log Level / سطح گزارشات 🎚️</label>
                         <div>
                             <select id="logLevel" name="logLevel">
-                                <option value="none">Disabled</option>
-                                <option value="warning">Warning</option>
-                                <option value="error">Error</option>
-                                <option value="info">Info</option>
-                                <option value="debug">Debug</option>
+                                <option value="none">Disabled / غیرفعال</option>
+                                <option value="warning">Warning / هشدار</option>
+                                <option value="error">Error / خطا</option>
+                                <option value="info">Info / اطلاعات</option>
+                                <option value="debug">Debug / دیباگ</option>
                             </select>
                         </div>
                     </div>
@@ -87,7 +87,7 @@
             </details>
             <details class="details">
                 <summary>
-                    <h3>VLESS - Trojan
+                    <h3>VLESS - Trojan / ویلس - تروجان
                         <a href="https://bia-pain-bache.github.io/BPB-Worker-Panel/configuration/vless-trojan/"
                             target="_blank" title="Help">
                             <span class="material-symbols-rounded">info</span>
@@ -96,20 +96,20 @@
                 </summary>
                 <div class="section">
                     <div class="form-control">
-                        <label for="remoteDNS">🌏 Remote DNS</label>
+                        <label for="remoteDNS">Remote DNS / دی‌ان‌اس خارجی 🌏</label>
                         <div>
                             <input type="text" id="remoteDNS" name="remoteDNS" required>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="outProxy">✈️ Chain Proxy</label>
+                        <label for="outProxy">Chain Proxy / پروکسی زنجیره‌ای ✈️</label>
                         <div>
                             <input type="text" id="outProxy" name="outProxy">
                         </div>
                     </div>
                     <div class="form-control">
                         <label for="cleanIPs">
-                            ✨ Clean IPs / Domains
+                            Clean IPs / Domains / آی‌پی و دامنه‌های تمیز ✨
                             <a class="scanner" href="https://github.com/bia-pain-bache/Cloudflare-Clean-IP-Scanner"
                                 title="Scanner" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-rounded">open_in_new</span>
@@ -120,7 +120,7 @@
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="VLConfigs">⚙️ Protocols</label>
+                        <label for="VLConfigs">Protocols / پروتکل‌ها ⚙️</label>
                         <div>
                             <div class="protocols inner-container">
                                 <div class="proto">
@@ -137,19 +137,19 @@
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="tls-ports">🔒 TLS Ports</label>
+                        <label for="tls-ports">TLS Ports / پورت‌های امن 🔒</label>
                         <div>
                             <div id="tls-ports" class="rules inner-container"></div>
                         </div>
                     </div>
                     <div id="none-tls" class="form-control" style="display: none;">
-                        <label for="non-tls-ports">🔓 non-TLS Ports</label>
+                        <label for="non-tls-ports">non-TLS Ports / پورت‌های غیر امن 🔓</label>
                         <div>
                             <div id="non-tls-ports" class="rules inner-container"></div>
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="fingerprint">👆 Fingerprint</label>
+                        <label for="fingerprint">Fingerprint / اثر انگشت 👆</label>
                         <div>
                             <select id="fingerprint" name="fingerprint">
                                 <option value="chrome">chrome</option>
@@ -166,34 +166,34 @@
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="bestVLTRInterval">🔄 Best Interval</label>
+                        <label for="bestVLTRInterval">Best Interval / بازه بهینه 🔄</label>
                         <div>
                             <input type="number" id="bestVLTRInterval" name="bestVLTRInterval" min="10" max="90">
                         </div>
                     </div>
                     <div class="form-control">
-                        <label for="enableTFO">⏩ TCP Fast Open</label>
+                        <label for="enableTFO">TCP Fast Open / شروع سریع تی‌سی‌پی ⏩</label>
                         <div>
                             <select id="enableTFO" name="enableTFO">
-                                <option value="true">Enabled</option>
-                                <option value="false">Disabled</option>
+                                <option value="true">Enabled / فعال</option>
+                                <option value="false">Disabled / غیرفعال</option>
                             </select>
                         </div>
                     </div>
                     <div class="container">
                         <div class="section">
-                            <h4><span class="material-symbols-rounded">tune</span> ECH</h4>
+                            <h4><span class="material-symbols-rounded">tune</span> ECH / رمزنگاری هدر</h4>
                             <div class="form-control">
-                                <label for="enableECH">🎭 ECH</label>
+                                <label for="enableECH">ECH / رمزنگاری هدر 🎭</label>
                                 <div>
                                     <select id="enableECH" name="enableECH">
-                                        <option value="true">Enabled</option>
-                                        <option value="false">Disabled</option>
+                                        <option value="true">Enabled / فعال</option>
+                                        <option value="false">Disabled / غیرفعال</option>
                                     </select>
                                 </div>
                             </div>
                             <div class="form-control">
-                                <label for="echServerName">🧢 ECH Server Name</label>
+                                <label for="echServerName">ECH Server Name / نام سرور ECH 🧢</label>
                                 <div>
                                     <input type="text" id="echServerName" name="echServerName">
                                 </div>
@@ -202,19 +202,19 @@
                     </div>
                     <div class="container">
                         <div class="section">
-                            <h4><span class="material-symbols-rounded">tune</span> Proxy IP</h4>
+                            <h4><span class="material-symbols-rounded">tune</span> Proxy IP / آی‌پی پروکسی</h4>
                             <div class="form-control">
-                                <label for="proxyIPMode">🎚️ Mode</label>
+                                <label for="proxyIPMode">Mode / حالت 🎚️</label>
                                 <div>
                                     <select id="proxyIPMode" name="proxyIPMode">
-                                        <option value="proxyip">Proxy IP</option>
+                                        <option value="proxyip">Proxy IP / آی‌پی پروکسی</option>
                                         <option value="prefix">NAT64</option>
                                     </select>
                                 </div>
                             </div>
                             <div class="form-control">
                                 <label for="proxyIPs">
-                                    📍 Proxy IPs / Domains
+                                    Proxy IPs / Domains / آی‌پی‌ها و دامنه‌های پروکسی 📍
                                     <a class="scanner" href="/proxy-ip" title="Proxy IPs" target="_blank"
                                         rel="noopener noreferrer">
                                         <span class="material-symbols-rounded">open_in_new</span>
@@ -226,7 +226,7 @@
                             </div>
                             <div class="form-control">
                                 <label for="prefixes">
-                                    📍 NAT64 Prefixes
+                                    NAT64 Prefixes / پیشوندهای NAT64 📍
                                     <a class="scanner"
                                         href="https://github.com/bia-pain-bache/BPB-Worker-Panel/blob/main/docs/NAT64Prefixes.md"
                                         title="NAT64 prefixes" target="_blank" rel="noopener noreferrer">
@@ -241,21 +241,21 @@
                     </div>
                     <div class="container">
                         <div class="section">
-                            <h4><span class="material-symbols-rounded">tune</span> Custom CDN</h4>
+                            <h4><span class="material-symbols-rounded">tune</span> Custom CDN / سی‌دی‌ان سفارشی</h4>
                             <div class="form-control">
-                                <label for="customCdnAddrs">💀 Addresses</label>
+                                <label for="customCdnAddrs">Addresses / آدرس‌ها 💀</label>
                                 <div>
                                     <textarea type="text" id="customCdnAddrs" name="customCdnAddrs" rows="1"></textarea>
                                 </div>
                             </div>
                             <div class="form-control">
-                                <label for="customCdnHost">💀 Host</label>
+                                <label for="customCdnHost">Host / هاست 💀</label>
                                 <div>
                                     <input type="text" id="customCdnHost" name="customCdnHost">
                                 </div>
                             </div>
                             <div class="form-control">
-                                <label for="customCdnSni">💀 SNI</label>
+                                <label for="customCdnSni">SNI / اس‌ان‌آی 💀</label>
                                 <div>
                                     <input type="text" id="customCdnSni" name="customCdnSni">
                                 </div>
