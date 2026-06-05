@@ -1,3 +1,4 @@
+# Doping VPN - Build and Release Workflow
 name: Build and Release
 
 permissions:
