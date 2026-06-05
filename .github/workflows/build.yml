@@ -5,13 +5,19 @@ permissions:
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - new-ui
+    tags:
+      - 'v*'
   schedule:
     - cron: '0 */1 * * *'
 
 jobs:
   build:
     if: |
-      github.event_name == 'workflow_dispatch' || 
+      github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'push' ||
       (github.event_name == 'schedule' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
 
@@ -32,23 +38,23 @@ jobs:
           node-version: "latest"
 
       - name: Install dependencies
-        run: npm install --production
+        run: npm install
 
       - name: Type check
         run: npm run check
-        
-      - name: Build project
-        run: npm run build
+
+      - name: Build project (obfuscated)
+        run: NODE_ENV=obfuscate npm run build
 
       - name: Read release note
         id: read_release
         shell: bash
         run: |
-          r=$(cat RELEASE.md)         
-          r="${r//'%'/'%25'}"                               
-          r="${r//$'\n'/'%0A'}"                             
-          r="${r//$'\r'/'%0D'}"                             
-          echo "RELEASE_BODY=$r" >> $GITHUB_OUTPUT          
+          r=$(cat RELEASE.md)
+          r="${r//'%'/'%25'}"
+          r="${r//$'\n'/'%0A'}"
+          r="${r//$'\r'/'%0D'}"
+          echo "RELEASE_BODY=$r" >> $GITHUB_OUTPUT
 
       - name: Upload Release Assets
         uses: svenstaro/upload-release-action@v2
@@ -56,10 +62,10 @@ jobs:
           repo_token: ${{ secrets.GITHUB_TOKEN }}
           file: dist/*
           tag: v${{ steps.get_version.outputs.version }}
-          release_name: Release v${{ steps.get_version.outputs.version }}
+          release_name: 🎖 Doping VPN v${{ steps.get_version.outputs.version }}
           overwrite: true
           file_glob: true
-          prerelease: ${{ github.ref != 'refs/heads/main' }}
-          promote: ${{ github.ref == 'refs/heads/main' }}
-          make_latest: ${{ github.ref == 'refs/heads/main' }}
+          prerelease: ${{ github.ref != 'refs/heads/main' && !startsWith(github.ref, 'refs/tags/') }}
+          promote: ${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/') }}
+          make_latest: ${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/') }}
           body: ${{ steps.read_release.outputs.RELEASE_BODY }}
